@@ -19,12 +19,12 @@ import { getFirestore, doc, setDoc, serverTimestamp } from 'firebase/firestore'
 
 // ── Firebase setup (same config as api/emails.js) ──────────────────────────
 const firebaseConfig = {
-  apiKey: "AIzaSyDlvW1FFJg0aTYOPUcIrlYxU6L7B6kdwwU",
-  authDomain: "slidev-demo-course.firebaseapp.com",
-  projectId: "slidev-demo-course",
-  storageBucket: "slidev-demo-course.firebasestorage.app",
-  messagingSenderId: "339581398931",
-  appId: "1:339581398931:web:3b3a1b76a2d9e46e398266"
+  apiKey: "AIzaSyDRr3kTrwgsRyAd8XF6C1YDHi_hHzsComE",
+  authDomain: "tamil-content-database.firebaseapp.com",
+  projectId: "tamil-content-database",
+  storageBucket: "tamil-content-database.firebasestorage.app",
+  messagingSenderId: "287191176097",
+  appId: "1:287191176097:web:ababf5f79ef962665bf1e0"
 };
 
 // Guard against duplicate initialization in Vite dev HMR

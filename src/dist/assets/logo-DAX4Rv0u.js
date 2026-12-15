@@ -1,0 +1,1 @@
+var e=`/assets/logo-3GKuNP6Z.png`;export{e as t};

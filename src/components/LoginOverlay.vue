@@ -351,7 +351,7 @@ function initGoogleSignIn() {
       }
 
       window.google.accounts.id.initialize({
-        client_id: '207254417956-cgi3av80ac090nqrurpjkdhj19nievvp.apps.googleusercontent.com',
+        client_id: '1047658828735-f8r3venlck48p6s498ltn0neh049ples.apps.googleusercontent.com',
         callback: handleGoogleSignInCallback,
         auto_select: false
       })
