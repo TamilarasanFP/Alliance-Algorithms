@@ -1,0 +1,1 @@
+<!-- ============ Bubble Sort Visualiser ============ --> <Slide2 topic="Bubble Sort Algorithm"> <template #content> <BubbleSortViz :initial="[45, 12, 89, 34, 23, 70, 10, 58]" /> </template> </Slide2>
